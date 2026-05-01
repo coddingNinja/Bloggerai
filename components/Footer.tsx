@@ -27,6 +27,8 @@ export default function Footer() {
               <li><Link href="/about" className="hover:text-brand-600">About Us</Link></li>
               <li><Link href="/contact" className="hover:text-brand-600">Contact</Link></li>
               <li><Link href="/privacy" className="hover:text-brand-600">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="hover:text-brand-600">Terms & Conditions</Link></li>
+              <li><Link href="/disclaimer" className="hover:text-brand-600">Disclaimer</Link></li>
             </ul>
           </div>
         </div>
